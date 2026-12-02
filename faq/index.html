@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>데이컬러 - 자주하는 질문</title>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>
+  /* 질문은 [질문, 답] 순서. 답 안의 줄바꿈은 \n. 화면 이름은 앱 메뉴 이름과 같게 쓴다 */
+  window.FAQ = {
+    ko: [
+      ["기록은 어디에 저장되나요?", "일기·디데이·할 일은 모두 내 아이폰 안에만 저장돼요. 데이컬러 서버로 보내지 않아요.\n그래서 앱을 지우면 기록도 함께 지워져요. 꼭 백업 파일을 만들어 두세요."],
+      ["백업과 복원은 어떻게 하나요?", "더보기 › 데이터 › 수동 백업 & 복원에서 '새로운 백업 파일 만들기'를 눌러요. 만든 파일을 iCloud Drive·구글 드라이브 같은 안전한 곳으로 옮겨 두세요.\n복원할 때는 같은 화면에서 저장해 둔 백업 파일을 골라요."],
+      ["휴대폰을 바꾸거나 앱을 다시 설치했어요.", "예전 기기에서 만든 백업 파일이 있으면 새 기기에서 더보기 › 데이터 › 수동 백업 & 복원으로 그대로 되살릴 수 있어요."],
+      ["일기 글꼴이 기본 글꼴로 보여요.", "앱 용량을 줄이려고 한·중·일 꾸밈 글꼴은 필요할 때 받아요. 더보기 › 일기 글꼴에서 마음에 드는 글꼴을 받아 주세요. 받을 때만 인터넷이 필요해요."],
+      ["잠금 비밀번호를 잊어버렸어요.", "잠금 화면에서 Face ID·Touch ID 또는 아이폰 비밀번호로도 열 수 있어요. 연 다음 더보기 › 잠금에서 비밀번호를 다시 정해 주세요."],
+      ["알림이 오지 않아요.", "아이폰 설정 › 알림 › 데이컬러에서 알림 허용을 켜 주세요. 그다음 앱의 더보기 › 알림에서 일기 알림·디데이 알림이 켜져 있는지 확인해 주세요."],
+      ["앱 언어를 바꾸고 싶어요.", "더보기 › 언어를 누르면 아이폰 설정의 데이컬러 화면으로 가요. 거기서 '언어'를 고르면 돼요."],
+      ["구독이나 광고가 있나요?", "없어요. 한 번 구매하면 모든 기능을 쓸 수 있어요."]
+    ],
+    en: [
+      ["Where are my records stored?", "Your diary, D-Days and to-dos are stored only on your iPhone. They are never sent to our servers.\nThat also means deleting the app deletes your records, so please keep a backup file."],
+      ["How do I back up and restore?", "Go to More › Data › Manual backup & restore and tap 'Create a new backup file'. Move the file to a safe place such as iCloud Drive or Google Drive.\nTo restore, choose your saved backup file on the same screen."],
+      ["I changed phones or reinstalled the app.", "If you have a backup file from your old device, restore it on the new one from More › Data › Manual backup & restore."],
+      ["My diary shows the default font.", "To keep the app small, decorative Korean, Chinese and Japanese fonts are downloaded only when you need them. Open More › Diary Fonts and download the ones you like. An internet connection is needed only while downloading."],
+      ["I forgot my lock passcode.", "On the lock screen you can also unlock with Face ID, Touch ID or your iPhone passcode. Then set a new passcode in More › Lock."],
+      ["I'm not getting notifications.", "Turn on Allow Notifications in iPhone Settings › Notifications › DayColor. Then check that Diary and D-Day notifications are on in More › Notification."],
+      ["How do I change the app language?", "Tap More › Language to open DayColor in iPhone Settings, then choose a language there."],
+      ["Are there subscriptions or ads?", "No. One purchase unlocks every feature."]
+    ]
+  };
+  window.I18N = {
+    ko: { _title: "데이컬러 - 자주하는 질문", title: "자주하는 질문", contact_t: "답을 찾지 못하셨나요?", contact_d: "앱의 더보기 › 1:1 문의로 남겨 주시면 확인 후 답변 드릴게요. 답변은 같은 화면의 '내 문의 내역'에서 볼 수 있어요.", back: "DayColor" },
+    en: { _title: "DayColor - FAQ", title: "FAQ", contact_t: "Didn't find your answer?", contact_d: "Send us a message from More › Contact us in the app. You'll find our reply under 'My inquiries' on the same screen.", back: "DayColor" }
+  };
+  </script>
+  <script src="/assets/site.js"></script>
+  <style>
+    .contact { margin-top: 36px; background: var(--card); border-radius: 20px; padding: 24px; }
+    .contact strong { display: block; font-size: 16px; margin-bottom: 6px; }
+    .contact p { margin: 0; color: var(--sub); font-size: 15px; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="page-top"><a class="home" href="/" data-keep-lang><img src="/assets/icon-128.png" width="26" height="26" alt=""><span data-i18n="back">DayColor</span></a><button class="lang-btn" type="button" style="color:var(--sub)">English</button></div>
+    <h1 data-i18n="title">자주하는 질문</h1>
+    <div class="list" id="faq"></div>
+    <div class="contact" id="contact"><strong data-i18n="contact_t">답을 찾지 못하셨나요?</strong><p data-i18n="contact_d"></p></div>
+  </div>
+  <script>
+  (function () {
+    var box = document.getElementById('faq');
+    function render(lang) {
+      box.innerHTML = '';
+      (window.FAQ[lang] || window.FAQ.en).forEach(function (row, i) {
+        var d = document.createElement('details');
+        var s = document.createElement('summary');
+        var q = document.createElement('span'); q.className = 'q'; q.textContent = row[0];
+        s.appendChild(q); d.appendChild(s);
+        var a = document.createElement('div'); a.className = 'a';
+        row[1].split('\n').forEach(function (line, idx) { if (idx) a.appendChild(document.createElement('br')); a.appendChild(document.createTextNode(line)); });
+        d.appendChild(a); box.appendChild(d);
+      });
+    }
+    document.addEventListener('site-lang', function (e) { render(e.detail); });
+  })();
+  </script>
+</body>
+</html>

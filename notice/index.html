@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>데이컬러 - 공지사항</title>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>
+  window.I18N = {
+    ko: { _title: "데이컬러 - 공지사항", title: "공지사항", empty: "아직 공지사항이 없어요.", error: "공지사항을 불러오지 못했어요.", retry: "다시 불러오기", back: "DayColor" },
+    en: { _title: "DayColor - Notice", title: "Notice", empty: "No notices yet.", error: "We couldn't load the notices.", retry: "Try again", back: "DayColor" }
+  };
+  </script>
+  <script src="/assets/site.js"></script>
+</head>
+<body>
+  <div class="page">
+    <div class="page-top"><a class="home" href="/" data-keep-lang><img src="/assets/icon-128.png" width="26" height="26" alt=""><span data-i18n="back">DayColor</span></a><button class="lang-btn" type="button" style="color:var(--sub)">English</button></div>
+    <h1 data-i18n="title">공지사항</h1>
+    <div class="list" id="notices" aria-live="polite"></div>
+  </div>
+  <script src="/notice/notice.js"></script>
+</body>
+</html>

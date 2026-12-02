@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>데이컬러 DayColor — 하루를 색으로 기록하는 다이어리</title>
+  <meta name="description" content="DayColor - Diary & Planner. 일기·디데이·할 일을 한곳에서, 오늘의 색으로 담아 보세요.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://daycolor.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DayColor">
+  <meta property="og:title" content="DayColor - Diary & Planner">
+  <meta property="og:description" content="Color your every day. Diary, D-Day and To-do in one place.">
+  <meta property="og:url" content="https://daycolor.app/">
+  <meta property="og:image" content="https://daycolor.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="apple-itunes-app" content="app-id=1623719373">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    :root { --accent: #7b66ff; --accent-2: #ff8ad8; }
+    .c-yellow { background: #fff3b0; color: #b38600; }
+    .c-pink { background: #ffe1f4; color: #d0459c; }
+    .c-blue { background: #d9f3ff; color: #1a8fc4; }
+    .c-purple { background: #e7e2ff; color: #5b45e0; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ico { filter: brightness(.9); } }
+    :root[data-theme="dark"] .ico { filter: brightness(.9); }
+  </style>
+  <script>window.I18N = {
+    ko: {
+      _title: "데이컬러 DayColor — 하루를 색으로 기록하는 다이어리",
+      nav_notice: "공지사항", nav_faq: "자주하는 질문",
+      hero_title: "오늘 하루를 색으로 남겨요",
+      hero_lead: "일기·디데이·할 일을 한곳에서. 기분에 맞는 색 하나로 하루를 가볍게 기록해 보세요.",
+      store_small: "Download on the", store: "App Store",
+      feat_badge: "Features", feat_title: "작고 단정한 하루 기록",
+      feat_lead: "꼭 필요한 것만 담았어요. 기록은 내 아이폰 안에 안전하게 남아요.",
+      f1_t: "컬러 일기", f1_d: "오늘의 기분을 색으로 고르고 한 줄, 또는 사진 한 장으로 남겨요.",
+      f2_t: "디데이", f2_d: "생일·기념일·시험 날까지. 음력과 매년·매월·매주 반복도 돼요.",
+      f3_t: "할 일", f3_d: "오늘 할 일을 적고 하나씩 체크하며 하루를 정리해요.",
+      f4_t: "잠금과 백업", f4_d: "Face ID·비밀번호 잠금, 파일 백업과 복원으로 기록을 지켜요.",
+      help_badge: "Help", help_title: "도움이 필요하세요?",
+      h1_t: "공지사항", h1_d: "업데이트와 새 소식",
+      h2_t: "자주하는 질문", h2_d: "백업·글꼴·알림 등",
+      h3_t: "1:1 문의", h3_d: "앱 '더보기'에서 남겨 주세요",
+      ft_privacy: "개인정보처리방침"
+    },
+    en: {
+      _title: "DayColor — Diary & Planner",
+      nav_notice: "Notice", nav_faq: "FAQ",
+      hero_title: "Color your every day",
+      hero_lead: "Diary, D-Day and To-do in one place. Pick a color for today's mood and keep your day, simply.",
+      store_small: "Download on the", store: "App Store",
+      feat_badge: "Features", feat_title: "A small, tidy daily record",
+      feat_lead: "Only what you need. Your records stay safely on your iPhone.",
+      f1_t: "Color diary", f1_d: "Choose a color for your mood and add a line or a photo.",
+      f2_t: "D-Day", f2_d: "Birthdays, anniversaries, exams. Lunar dates and yearly, monthly or weekly repeats.",
+      f3_t: "To-do", f3_d: "Write down today's tasks and check them off one by one.",
+      f4_t: "Lock & backup", f4_d: "Face ID or passcode lock, plus file backup and restore.",
+      help_badge: "Help", help_title: "Need a hand?",
+      h1_t: "Notice", h1_d: "Updates and news",
+      h2_t: "FAQ", h2_d: "Backup, fonts, notifications…",
+      h3_t: "Contact us", h3_d: "Open 'More' in the app",
+      ft_privacy: "Privacy Policy"
+    }
+  };</script>
+  <script src="/assets/site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/icon-128.png" width="30" height="30" alt="">DayColor</a>
+      <nav class="nav">
+        <a class="hide-sm" href="/notice/" data-keep-lang data-i18n="nav_notice">공지사항</a>
+        <a class="hide-sm" href="/faq/" data-keep-lang data-i18n="nav_faq">자주하는 질문</a>
+        <button class="lang-btn" type="button">English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <img class="app-icon" src="/assets/icon-256.png" width="96" height="96" alt="DayColor" fetchpriority="high">
+        <h1 data-i18n="hero_title">오늘 하루를 색으로 남겨요</h1>
+        <p class="lead" data-i18n="hero_lead">일기·디데이·할 일을 한곳에서. 기분에 맞는 색 하나로 하루를 가볍게 기록해 보세요.</p>
+        <div class="store-row">
+          <a class="store-btn" href="https://apps.apple.com/app/id1623719373" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.54 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.32-3.5zM14.2 6.1c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.08 1.96-.49 2.56-1.21z"/></svg>
+            <span><small data-i18n="store_small">Download on the</small><span class="t" data-i18n="store">App Store</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="features">
+      <div class="wrap">
+        <div class="block-head">
+          <span class="badge" data-i18n="feat_badge">Features</span>
+          <h2 data-i18n="feat_title">작고 단정한 하루 기록</h2>
+          <p data-i18n="feat_lead">꼭 필요한 것만 담았어요. 기록은 내 아이폰 안에 안전하게 남아요.</p>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <div class="ico c-yellow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><circle cx="16" cy="8" r="3.2"/><circle cx="8" cy="16" r="3.2"/><circle cx="16" cy="16" r="3.2"/></svg></div>
+            <h3 data-i18n="f1_t">컬러 일기</h3>
+            <p data-i18n="f1_d">오늘의 기분을 색으로 고르고 한 줄, 또는 사진 한 장으로 남겨요.</p>
+          </div>
+          <div class="feature">
+            <div class="ico c-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 7.5 6.2z"/></svg></div>
+            <h3 data-i18n="f2_t">디데이</h3>
+            <p data-i18n="f2_d">생일·기념일·시험 날까지. 음력과 매년·매월·매주 반복도 돼요.</p>
+          </div>
+          <div class="feature">
+            <div class="ico c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.3 2.7 2.7L16.2 9.5"/></svg></div>
+            <h3 data-i18n="f3_t">할 일</h3>
+            <p data-i18n="f3_d">오늘 할 일을 적고 하나씩 체크하며 하루를 정리해요.</p>
+          </div>
+          <div class="feature">
+            <div class="ico c-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></div>
+            <h3 data-i18n="f4_t">잠금과 백업</h3>
+            <p data-i18n="f4_d">Face ID·비밀번호 잠금, 파일 백업과 복원으로 기록을 지켜요.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="help" style="padding-top:0">
+      <div class="wrap">
+        <div class="block-head">
+          <span class="badge" data-i18n="help_badge">Help</span>
+          <h2 data-i18n="help_title">도움이 필요하세요?</h2>
+        </div>
+        <div class="help">
+          <a href="/notice/" data-keep-lang><div><strong data-i18n="h1_t">공지사항</strong><span data-i18n="h1_d">업데이트와 새 소식</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+          <a href="/faq/" data-keep-lang><div><strong data-i18n="h2_t">자주하는 질문</strong><span data-i18n="h2_d">백업·글꼴·알림 등</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+          <a href="/faq/#contact" data-keep-lang><div><strong data-i18n="h3_t">1:1 문의</strong><span data-i18n="h3_d">앱 '더보기'에서 남겨 주세요</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Dreamkit.</span>
+      <nav>
+        <a href="https://privacypolicy.daycolor.app/" data-i18n="ft_privacy">개인정보처리방침</a>
+        <a href="https://www.instagram.com/daycolor.app/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
