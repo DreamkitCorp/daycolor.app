@@ -10,30 +10,33 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/site.css">
   <script>
-  /* 묶음마다 { t: 묶음 이름, q: [[질문, 답], …] }. 답 안의 줄바꿈은 \n. 화면 이름은 앱 메뉴 이름과 같게 쓴다 (2026-12-03 최신화: 2.0.0 iCloud·글꼴·검색) */
+  /* 묶음마다 { t: 묶음 이름, q: [[질문, 답], …] }. 답 안의 줄바꿈은 \n. 화면 이름은 앱 메뉴 이름과 같게 쓴다 (2026-12-07 최신화: 2.0.0 아이패드·컬러 패드·동영상·더보기 새 메뉴 경로) */
   window.FAQ = {
     ko: [
       { t: "iCloud 백업 · 동기화", q: [
         ["기록은 어디에 저장되나요?", "일기·사진·동영상·디데이·할 일은 내 아이폰과 내 iCloud(나만 열 수 있는 공간)에 저장돼요. 데이컬러 서버로는 보내지 않아서 개발진도 기록을 볼 수 없어요."],
-        ["iCloud 백업 & 동기화는 어떻게 켜나요?", "따로 켤 필요 없어요. 2.0.0 업데이트부터 아이폰이 iCloud에 로그인되어 있으면 저장할 때마다 자동으로 iCloud에 올라가요.\n더보기 › 데이터 › iCloud 백업 & 동기화 오른쪽에서 마지막 동기화 시각(방금 전·5분 전…)을 볼 수 있어요. 줄을 누르면 '지금 동기화'로 바로 맞출 수도 있어요."],
-        ["예전에 쓴 기록도 iCloud에 올라가나요?", "네. 2.0.0으로 업데이트한 뒤 처음 앱을 열면 그동안 쓴 기록이 모두 iCloud에 올라가요. 화면 위에 'iCloud에 올리는 중 n%'가 보이고, '동기화 완료'가 뜨면 끝난 거예요.\n기록이 많으면 시간이 걸리니 와이파이에서 앱을 켜 둔 채 기다려 주세요."],
-        ["휴대폰을 바꾸거나 앱을 다시 설치했어요.", "예전과 같은 Apple 계정으로 로그인한 뒤 데이컬러를 열면 자동으로 되살아나요. 화면 위에 'iCloud에서 받는 중 n%'가 보이고, 받은 일기부터 바로 화면에 나타나요.\n사진·동영상이 많으면 시간이 걸릴 수 있어요. 받는 동안에는 앱을 닫지 말고 와이파이에서 기다려 주세요."],
-        ["아이폰과 아이패드에서 같이 쓸 수 있나요?", "네. 같은 Apple 계정으로 로그인한 기기끼리 자동으로 맞춰지고, 기기 개수 제한도 없어요. 다른 기기에서 쓴 내용은 앱을 열거나 돌아올 때 들어와요.\n같은 일기를 두 기기에서 고쳤다면 나중에 고친 내용으로 맞춰져요."],
-        ["동기화가 안 돼요.", "더보기 › 데이터 › iCloud 백업 & 동기화 오른쪽 글자를 확인해 주세요.\n· 꺼짐: 아이폰 설정 › [내 이름] › iCloud에 로그인되어 있는지, 'iCloud를 사용하는 앱'에서 데이컬러가 켜져 있는지 확인해 주세요.\n· 저장 공간 부족: iCloud 공간을 비우면 멈춘 곳부터 이어서 해요.\n· 실패: 인터넷 연결을 확인한 뒤 줄을 눌러 '지금 동기화'를 해 주세요."],
+        ["iCloud 백업 & 동기화는 어떻게 켜나요?", "따로 켤 필요 없어요. 2.0.0 업데이트부터 아이폰이 iCloud에 로그인되어 있으면 저장할 때마다 자동으로 iCloud에 올라가요.\n더보기 › 데이터 관리 › iCloud 백업 & 동기화 오른쪽에서 마지막 동기화 시각(방금 전·5분 전…)을 볼 수 있어요. 줄을 누르면 '지금 동기화'로 바로 맞출 수도 있어요."],
+        ["예전에 쓴 기록도 iCloud에 올라가나요?", "네. 2.0.0으로 업데이트한 뒤 처음 앱을 열면 그동안 쓴 기록이 모두 iCloud에 올라가요. 화면 위에 'iCloud 동기화중 n%'가 보이고, 100%가 되면 끝난 거예요.\n기록이 많으면 시간이 걸릴 수 있어요. 와이파이에서 기다려 주세요. 중간에 앱을 나가도 이어서 진행돼요."],
+        ["휴대폰을 바꾸거나 앱을 다시 설치했어요.", "예전과 같은 Apple 계정으로 로그인한 뒤 데이컬러를 열면 자동으로 되살아나요. 화면 위에 'iCloud 동기화중 n%'가 보이고, 받은 일기부터 바로 화면에 나타나요.\n사진·동영상이 많으면 시간이 걸릴 수 있어요. 와이파이에서 기다려 주세요."],
+        ["아이패드에서도 쓸 수 있나요?", "네. 2.0.0부터 아이패드 큰 화면에 맞춰 보여요. 가로로 두면 왼쪽 달력에서 날짜를 고르고 오른쪽에서 바로 일기를 볼 수 있어요.\n같은 Apple 계정으로 로그인한 기기끼리 자동으로 맞춰지고, 기기 개수 제한도 없어요. 다른 기기에서 쓴 내용은 앱을 열거나 돌아올 때 들어와요.\n같은 일기를 두 기기에서 고쳤다면 나중에 고친 내용으로 맞춰져요."],
+        ["동기화가 안 돼요.", "더보기 › 데이터 관리 › iCloud 백업 & 동기화 오른쪽 글자를 확인해 주세요.\n· 꺼짐: 아이폰 설정 › [내 이름] › iCloud에 로그인되어 있는지, 'iCloud를 사용하는 앱'에서 데이컬러가 켜져 있는지 확인해 주세요.\n· 저장 공간 부족: iCloud 공간을 비우면 멈춘 곳부터 이어서 해요.\n· 실패: 인터넷 연결을 확인한 뒤 줄을 눌러 '지금 동기화'를 해 주세요."],
         ["iCloud 동기화는 유료인가요?", "데이컬러에서는 무료예요. 다만 기록은 내 iCloud 공간(애플 기본 5GB)을 쓰기 때문에, 공간이 부족하면 애플의 iCloud+ 요금제가 필요할 수 있어요."],
         ["한 기기에서 지우면 어떻게 되나요?", "지운 일기·디데이·할 일은 iCloud와 다른 기기에서도 함께 지워져요. 혹시 모를 실수에 대비해 가끔 백업 파일도 만들어 두면 좋아요."]
       ]},
       { t: "백업 파일", q: [
-        ["백업 파일은 어떻게 만들고 되살리나요?", "iCloud와 따로, 파일로 보관하고 싶을 때 써요. 더보기 › 데이터 › 수동 백업 & 복원에서 '새로운 백업 파일 만들기'를 눌러요. 만든 파일은 iCloud Drive·구글 드라이브 같은 안전한 곳으로 옮겨 두세요. 앱을 지우면 앱 안의 백업 파일도 함께 지워져요.\n되살릴 때는 같은 화면에서 저장해 둔 백업 파일을 골라요."]
+        ["백업 파일은 어떻게 만들고 되살리나요?", "iCloud와 따로, 파일로 보관하고 싶을 때 써요. 더보기 › 데이터 관리 › 수동 백업 & 복원에서 '새로운 백업 파일 만들기'를 눌러요. 만든 파일은 iCloud Drive·구글 드라이브 같은 안전한 곳으로 옮겨 두세요. 앱을 지우면 앱 안의 백업 파일도 함께 지워져요.\n되살릴 때는 같은 화면에서 저장해 둔 백업 파일을 골라요."]
       ]},
       { t: "일기 쓰기 · 꾸미기", q: [
-        ["일기 글꼴이 기본 글꼴로 보여요.", "2.0.0부터 앱 용량을 줄이려고 한·중·일 꾸밈 글꼴은 필요할 때 받아요. 더보기 › 시스템 › 일기 글꼴에서 마음에 드는 글꼴만 받거나 '모두 받기'를 눌러 주세요. 예전 일기를 열 때 글꼴이 없으면 받을지 먼저 물어봐요.\n받을 때만 인터넷이 필요하고, 받은 글꼴은 그 기기에만 저장돼요. 새 기기에서는 다시 받아 주세요."],
-        ["지난 일기를 찾고 싶어요.", "일기 탭 왼쪽 위 돋보기를 누르면 날짜(예: 2026.12.02, 12월 2일)·제목·내용을 한 번에 찾을 수 있어요. 일기 탭의 '전체'에서는 모든 일기를 최신순·과거순으로 볼 수 있어요."]
+        ["일기에 사진·동영상은 몇 개까지 넣을 수 있나요?", "'일반 일기'에 사진과 동영상을 합쳐 최대 30개까지 넣을 수 있어요. 동영상은 한 편에 최대 3분이고, 화질이 아주 높으면 용량을 줄이려고 720p로 맞춰 저장해요.\n사진·동영상은 본인의 iCloud 계정 용량을 사용해요."],
+        ["컬러칩에 원하는 색이 없어요.", "컬러 일기를 쓸 때 컬러 상자 제목 오른쪽 아이콘을 누르면 '컬러 패드'로 바뀌어요. 가로로 색을, 세로로 연하고 진함을 골라요. 마지막에 쓴 방식을 기억해요."],
+        ["일기 글꼴이 기본 글꼴로 보여요.", "2.0.0부터 앱 용량을 줄이려고 한·중·일 꾸밈 글꼴은 필요할 때 받아요. 더보기 › 글꼴 관리에서 마음에 드는 글꼴만 받거나 '모두 받기'를 눌러 주세요. 예전 일기를 열 때 글꼴이 없으면 받을지 먼저 물어봐요.\n받을 때만 인터넷이 필요하고, 받은 글꼴은 그 기기에만 저장돼요. 새 기기에서는 다시 받아 주세요."],
+        ["지난 일기를 찾고 싶어요.", "일기 탭 왼쪽 위 돋보기를 누르면 날짜(예: 2026.12.02, 12월 2일)·제목·내용을 한 번에 찾을 수 있어요. 타임라인의 '전체'에서는 모든 일기를 최신순·과거순으로 볼 수 있어요."]
       ]},
       { t: "설정", q: [
         ["잠금 비밀번호를 잊어버렸어요.", "잠금 화면에서 Face ID·Touch ID 또는 아이폰 비밀번호로도 열 수 있어요. 연 다음 더보기 › 잠금에서 비밀번호를 다시 정해 주세요."],
         ["알림이 오지 않아요.", "아이폰 설정 › 알림 › 데이컬러에서 알림 허용을 켜 주세요. 그다음 앱의 더보기 › 알림에서 일기 알림·디데이 알림이 켜져 있는지 확인해 주세요."],
-        ["앱 언어를 바꾸고 싶어요.", "더보기 › 시스템 › 언어를 누르면 아이폰 설정의 데이컬러 화면으로 가요. 거기서 '언어'를 고르면 돼요. 35개 언어를 지원해요."],
+        ["앱 언어를 바꾸고 싶어요.", "더보기 › 언어를 누르면 아이폰 설정의 데이컬러 화면으로 가요. 거기서 '언어'를 고르면 돼요. 35개 언어를 지원해요."],
+        ["업데이트가 안 보여요.", "2.0.0은 iOS 26 이상 아이폰·아이패드에서 설치할 수 있어요. 아이폰 설정 › 일반 › 소프트웨어 업데이트에서 iOS를 먼저 올려 주세요."],
         ["구독이나 광고가 있나요?", "없어요. 한 번 구매하면 구독도 광고도 없이 모든 기능을 쓸 수 있어요."]
       ]}
     ],
@@ -41,9 +44,9 @@
       { t: "iCloud Backup & Sync", q: [
         ["Where are my records stored?", "Your journal, photos, videos, D-days and to-dos are stored on your iPhone and in your own private iCloud. Nothing is sent to DayColor servers, so not even our team can see your records."],
         ["How do I turn on iCloud Backup & Sync?", "There's nothing to turn on. From version 2.0.0, if your iPhone is signed in to iCloud, every change is saved to iCloud automatically.\nYou can see the last sync time (Just now, 5 min ago…) next to More › Data › iCloud Backup & Sync. Tap the row and choose 'Sync now' to sync right away."],
-        ["Will my older records be uploaded too?", "Yes. The first time you open the app after updating to 2.0.0, everything you've written is uploaded to iCloud. You'll see 'Uploading to iCloud n%' at the top, and 'Sync complete' when it's done.\nIf you have a lot of records, keep the app open on Wi-Fi until it finishes."],
-        ["I changed phones or reinstalled the app.", "Sign in with the same Apple Account as before and open DayColor. Your records come back automatically. 'Downloading from iCloud n%' appears at the top, and entries show up as soon as they arrive.\nMany photos and videos can take a while, so keep the app open on Wi-Fi until it's done."],
-        ["Can I use it on my iPhone and iPad?", "Yes. Devices signed in to the same Apple Account stay in sync, with no limit on the number of devices. Changes from another device arrive when you open or return to the app.\nIf the same entry is edited on two devices, the later edit wins."],
+        ["Will my older records be uploaded too?", "Yes. The first time you open the app after updating to 2.0.0, everything you've written is uploaded to iCloud. You'll see 'iCloud Syncing n%' at the top. It's done at 100%.\nIf you have a lot of records, this can take a while, so stay on Wi-Fi. Syncing continues even if you leave the app."],
+        ["I changed phones or reinstalled the app.", "Sign in with the same Apple Account as before and open DayColor. Your records come back automatically. 'iCloud Syncing n%' appears at the top, and entries show up as soon as they arrive.\nMany photos and videos can take a while, so stay on Wi-Fi."],
+        ["Can I use it on iPad?", "Yes. From version 2.0.0, DayColor fits the larger iPad screen. In landscape, pick a date on the calendar at the left and read the entry right away on the right.\nDevices signed in to the same Apple Account stay in sync, with no limit on the number of devices. Changes from another device arrive when you open or return to the app.\nIf the same entry is edited on two devices, the later edit wins."],
         ["Sync isn't working.", "Check the text next to More › Data › iCloud Backup & Sync.\n· Off: make sure you're signed in under iPhone Settings › [your name] › iCloud, and that DayColor is on under 'Apps Using iCloud'.\n· Storage full: free up iCloud space and syncing continues where it stopped.\n· Failed: check your internet connection, then tap the row and choose 'Sync now'."],
         ["Is iCloud sync free?", "It's free in DayColor. Your records use your own iCloud storage (5 GB free from Apple), so you may need an iCloud+ plan if you run out of space."],
         ["What happens when I delete something on one device?", "Deleted entries, D-days and to-dos are removed from iCloud and your other devices too. To be safe, make a backup file now and then."]
@@ -52,20 +55,23 @@
         ["How do I make and restore a backup file?", "Use this when you want your own copy as a file, separate from iCloud. Go to More › Data › Manual Backup & Restore and tap 'Create a new backup file'. Move the file somewhere safe such as iCloud Drive or Google Drive, because backup files inside the app are deleted with the app.\nTo restore, choose your saved backup file on the same screen."]
       ]},
       { t: "Writing & styling", q: [
-        ["My journal shows the default font.", "From version 2.0.0, decorative Korean, Chinese and Japanese fonts are downloaded only when you need them, to keep the app small. Go to More › System › Diary Fonts and download the ones you like, or tap 'Download all'. When you open an older entry whose font is missing, the app asks if you'd like to download it.\nYou only need internet while downloading. Fonts are saved on that device only, so download them again on a new device."],
-        ["How do I find an old entry?", "Tap the magnifier at the top left of the Journal tab to search by date (e.g. 2026.12.02, Dec 2), title or text all at once. The 'All' view in the Journal tab lists every entry, newest or oldest first."]
+        ["How many photos and videos can I add to an entry?", "You can add up to 30 photos and videos in total to a Journal entry. Each video can be up to 3 minutes, and very high-quality videos are saved at 720p to save space.\nPhotos and videos use your own iCloud storage."],
+        ["The color I want isn't in the color chips.", "When writing a Color diary, tap the icon at the right of the color box title to switch to the color pad. Pick the hue left to right and lighter or deeper top to bottom. The app remembers the mode you used last."],
+        ["My journal shows the default font.", "From version 2.0.0, decorative Korean, Chinese and Japanese fonts are downloaded only when you need them, to keep the app small. Go to More › Fonts and download the ones you like, or tap 'Download all'. When you open an older entry whose font is missing, the app asks if you'd like to download it.\nYou only need internet while downloading. Fonts are saved on that device only, so download them again on a new device."],
+        ["How do I find an old entry?", "Tap the magnifier at the top left of the Journal tab to search by date (e.g. 2026.12.02, Dec 2), title or text all at once. The 'All' view in the timeline lists every entry, newest or oldest first."]
       ]},
       { t: "Settings", q: [
         ["I forgot my lock passcode.", "On the lock screen you can also unlock with Face ID, Touch ID or your iPhone passcode. Then set a new passcode in More › Lock."],
         ["I'm not getting notifications.", "Turn on Allow Notifications in iPhone Settings › Notifications › DayColor. Then check that Journal and Countdown reminders are on in More › Notifications."],
-        ["How do I change the app language?", "Tap More › System › Language to open DayColor in iPhone Settings, then choose a language there. 35 languages are supported."],
+        ["How do I change the app language?", "Tap More › Language to open DayColor in iPhone Settings, then choose a language there. 35 languages are supported."],
+        ["I don't see the update.", "Version 2.0.0 needs iOS 26 or later on iPhone and iPad. Update iOS first in iPhone Settings › General › Software Update."],
         ["Are there subscriptions or ads?", "No. One purchase unlocks every feature, with no subscription and no ads."]
       ]}
     ]
   };
   window.I18N = {
-    ko: { _title: "데이컬러 - 자주하는 질문", title: "자주하는 질문", contact_t: "답을 찾지 못하셨나요?", contact_d: "앱의 더보기 › 도움말 › 1:1 문의로 남겨 주시면 확인 후 답변 드릴게요. 답변은 같은 화면의 '내 문의 내역'에서 볼 수 있고, 앱을 다시 설치해도 그대로 남아 있어요.", back: "DayColor" },
-    en: { _title: "DayColor - FAQ", title: "FAQ", contact_t: "Didn't find your answer?", contact_d: "Send us a message from More › Help › Contact us in the app. You'll find our reply under 'My inquiries' on the same screen, even after reinstalling the app.", back: "DayColor" }
+    ko: { _title: "데이컬러 - 자주하는 질문", title: "자주하는 질문", contact_t: "답을 찾지 못하셨나요?", contact_d: "앱의 더보기 › 1:1 문의로 남겨 주시면 확인 후 답변 드릴게요. 답변은 같은 화면에서 볼 수 있고, 앱을 다시 설치해도 그대로 남아 있어요.", back: "DayColor" },
+    en: { _title: "DayColor - FAQ", title: "FAQ", contact_t: "Didn't find your answer?", contact_d: "Send us a message from More › Contact us in the app. You'll find our reply on the same screen, even after reinstalling the app.", back: "DayColor" }
   };
   </script>
   <script src="/assets/site.js"></script>
