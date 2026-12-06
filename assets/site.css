@@ -13,14 +13,8 @@
   --hero-sub: rgba(255, 255, 255, 0.72);
   --radius: 24px;
   --max: 1080px;
-  color-scheme: light;
+  color-scheme: light only;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0b0b0d; --text: #f3f3f5; --sub: #9b9fa7; --line: #222327; --card: #16171a; color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] { --bg: #0b0b0d; --text: #f3f3f5; --sub: #9b9fa7; --line: #222327; --card: #16171a; color-scheme: dark; }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }

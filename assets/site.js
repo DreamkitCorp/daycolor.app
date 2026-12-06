@@ -1,14 +1,12 @@
 /* 공통: 언어(ko/en)·테마·앱 안 보기 (2026-12-02)
  *  ?lang=ko|en   언어 고정 (없으면 기기 언어, 한국어가 아니면 영어)
- *  ?theme=dark|light  앱이 다크 모드 설정을 알려 줄 때
+ *  ?theme=…     예전 앱이 붙이던 값 — 사이트는 라이트 전용이라 무시한다 (2026-12-06)
  *  ?app=1        앱 안 사파리 화면 — 머리줄(홈 링크)을 숨긴다
  * 글은 각 페이지의 window.I18N = { ko: {...}, en: {...} } 에서 data-i18n 키로 넣는다 (textContent 만).
  */
 (function () {
   var q = new URLSearchParams(location.search);
   var root = document.documentElement;
-  var theme = q.get('theme');
-  if (theme === 'dark' || theme === 'light') root.setAttribute('data-theme', theme);
   if (q.get('app') === '1') root.classList.add('in-app');
 
   function pickLang() {
@@ -39,7 +37,6 @@
       var u = new URL(a.getAttribute('href'), location.href);
       u.searchParams.set('lang', lang);
       if (root.classList.contains('in-app')) u.searchParams.set('app', '1');
-      if (theme) u.searchParams.set('theme', theme);
       a.href = u.pathname + u.search;
     });
     var btn = document.querySelector('.lang-btn');
