@@ -58,7 +58,7 @@
   }
 
   var DEMO = {
-    ko: [{ title: '데이컬러 2.0.0 업데이트 안내', date: '2026-12-02', body: '최신 iOS 에 맞춰 앱을 새로 다듬었어요.\n· 35개 언어 지원\n· 일기 글꼴은 더보기 › 글꼴 관리에서 받아요\n· 1:1 문의를 앱 안에서 바로 남길 수 있어요' }],
+    ko: [{ title: '데이컬러 2.0.0 업데이트 안내', date: '2026-12-02', body: '최신 iOS 에 맞춰 앱을 새로 다듬었어요.\n· 35개 언어 지원\n· 일기 글꼴은 더보기 › 글꼴 관리에서 받아요\n· 앱 더보기 › \'1:1 문의\'에서 바로 남길 수 있어요' }],
     en: [{ title: 'DayColor 2.0.0 is here', date: '2026-12-02', body: 'Refreshed for the latest iOS.\n· 35 languages\n· Download diary fonts from More › Fonts\n· Contact us right inside the app' }]
   };
 
