@@ -184,6 +184,10 @@ section.block { padding: 88px 0; }
   opacity: 0; transition: opacity .35s ease;
 }
 .shot-img.is-on { opacity: 1; }
+.phone { transition: background-color .35s ease, box-shadow .35s ease; }
+.phone.is-bare { background-color: transparent; box-shadow: none; }
+.phone.is-bare::before { opacity: 0; }
+.shot-scene { inset: 0; width: 100%; height: 100%; border-radius: 0; }
 @media (max-width: 900px) {
   .shots { grid-template-columns: 1fr; gap: 24px; }
   .shot-tabs { flex-direction: row; overflow-x: auto; scrollbar-width: none; gap: 8px; margin: 0 -20px; padding: 0 20px 4px; scroll-snap-type: x proximity; }
