@@ -42,6 +42,14 @@
       f2_t: "디데이", f2_d: "생일·기념일·시험 날까지. 음력과 매년·매월·매주 반복도 돼요.",
       f3_t: "할 일", f3_d: "오늘 할 일을 적고 하나씩 체크하며 하루를 정리해요.",
       f4_t: "잠금과 백업", f4_d: "Face ID·비밀번호 잠금, 파일 백업과 복원으로 기록을 지켜요.",
+      sc_badge: "Screens", sc_title: "화면으로 살펴보기",
+      s1_t: "일기 캘린더", s1_d: "한 달의 기록을 색과 사진으로 한눈에 봐요.",
+      s2_t: "컬러 일기", s2_d: "손끝으로 밀어 그날의 색을 고르고, 스티커로 가볍게 꾸며요.",
+      s3_t: "일반 일기", s3_d: "사진·동영상을 최대 30개까지 글과 함께 담아요.",
+      s4_t: "추억하기", s4_d: "지난 일기를 사진·동영상과 함께 언제든 다시 꺼내 봐요.",
+      s5_t: "일기 검색", s5_d: "기억나는 단어 하나로 지난 일기를 바로 찾아요.",
+      s6_t: "디데이", s6_d: "기념일과 다가오는 날을 사진과 함께 챙겨요.",
+      s7_t: "할 일", s7_d: "해야 할 일을 묶음별로 나누고 진행도를 확인해요.",
       help_badge: "Help", help_title: "도움이 필요하세요?",
       h1_t: "공지사항", h1_d: "업데이트와 새 소식",
       h2_t: "자주하는 질문", h2_d: "백업·글꼴·알림 등",
@@ -60,6 +68,14 @@
       f2_t: "D-Day", f2_d: "Birthdays, anniversaries, exams. Lunar dates and yearly, monthly or weekly repeats.",
       f3_t: "To-do", f3_d: "Write down today's tasks and check them off one by one.",
       f4_t: "Lock & backup", f4_d: "Face ID or passcode lock, plus file backup and restore.",
+      sc_badge: "Screens", sc_title: "See it in action",
+      s1_t: "Diary calendar", s1_d: "See your month at a glance, in colors and photos.",
+      s2_t: "Color diary", s2_d: "Slide to pick today's color and decorate with stickers.",
+      s3_t: "Journal", s3_d: "Keep up to 30 photos and videos with your words.",
+      s4_t: "Look back", s4_d: "Revisit past days with their photos and videos.",
+      s5_t: "Search", s5_d: "Find any entry with a single word you remember.",
+      s6_t: "D-Day", s6_d: "Keep anniversaries and upcoming days, with photos.",
+      s7_t: "To-do", s7_d: "Group your tasks and track your progress.",
       help_badge: "Help", help_title: "Need a hand?",
       h1_t: "Notice", h1_d: "Updates and news",
       h2_t: "FAQ", h2_d: "Backup, fonts, notifications…",
@@ -68,6 +84,7 @@
     }
   };</script>
   <script src="/assets/site.js"></script>
+  <script src="/assets/shots.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -128,6 +145,38 @@
             <div class="ico c-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></div>
             <h3 data-i18n="f4_t">잠금과 백업</h3>
             <p data-i18n="f4_d">Face ID·비밀번호 잠금, 파일 백업과 복원으로 기록을 지켜요.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="screens" style="padding-top:0">
+      <div class="wrap">
+        <div class="block-head">
+          <span class="badge" data-i18n="sc_badge">Screens</span>
+          <h2 data-i18n="sc_title">화면으로 살펴보기</h2>
+        </div>
+        <div class="shots">
+          <div class="shot-tabs" role="tablist">
+            <button type="button" class="shot-tab is-on" role="tab" aria-selected="true" data-shot="0"><strong data-i18n="s1_t">일기 캘린더</strong><span data-i18n="s1_d">한 달의 기록을 색과 사진으로 한눈에 봐요.</span></button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="1"><strong data-i18n="s2_t">컬러 일기</strong><span data-i18n="s2_d">손끝으로 밀어 그날의 색을 고르고, 스티커로 가볍게 꾸며요.</span></button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="2"><strong data-i18n="s3_t">일반 일기</strong><span data-i18n="s3_d">사진·동영상을 최대 30개까지 글과 함께 담아요.</span></button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="3"><strong data-i18n="s4_t">추억하기</strong><span data-i18n="s4_d">지난 일기를 사진·동영상과 함께 언제든 다시 꺼내 봐요.</span></button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="4"><strong data-i18n="s5_t">일기 검색</strong><span data-i18n="s5_d">기억나는 단어 하나로 지난 일기를 바로 찾아요.</span></button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="5"><strong data-i18n="s6_t">디데이</strong><span data-i18n="s6_d">기념일과 다가오는 날을 사진과 함께 챙겨요.</span></button>
+            <button type="button" class="shot-tab" role="tab" aria-selected="false" data-shot="6"><strong data-i18n="s7_t">할 일</strong><span data-i18n="s7_d">해야 할 일을 묶음별로 나누고 진행도를 확인해요.</span></button>
+          </div>
+          <div class="shot-stage">
+            <div class="phone">
+              <img class="shot-img is-on" src="/assets/screens/calendar.webp" width="599" height="1300" alt="" loading="eager" decoding="async">
+              <img class="shot-img" src="/assets/screens/color.webp" width="599" height="1300" alt="" loading="lazy" decoding="async">
+              <img class="shot-img" src="/assets/screens/journal.webp" width="599" height="1300" alt="" loading="lazy" decoding="async">
+              <img class="shot-img" src="/assets/screens/memory.webp" width="599" height="1300" alt="" loading="lazy" decoding="async">
+              <img class="shot-img" src="/assets/screens/search.webp" width="599" height="1300" alt="" loading="lazy" decoding="async">
+              <img class="shot-img" src="/assets/screens/dday.webp" width="599" height="1300" alt="" loading="lazy" decoding="async">
+              <img class="shot-img" src="/assets/screens/todo.webp" width="599" height="1300" alt="" loading="lazy" decoding="async">
+            </div>
+            <p class="shot-cap" aria-live="polite"></p>
           </div>
         </div>
       </div>
