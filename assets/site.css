@@ -82,7 +82,7 @@ section.block { padding: 88px 0; }
 .feature p { margin: 0; color: var(--sub); font-size: 14.5px; }
 
 .help { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.help a {
+.help a, .help .static {
   display: flex; align-items: center; justify-content: space-between; gap: 12px; text-decoration: none;
   border: 1px solid var(--line); border-radius: 20px; padding: 22px 24px; transition: border-color .2s, transform .35s cubic-bezier(.22, 1, .36, 1);
 }
@@ -147,7 +147,7 @@ section.block { padding: 88px 0; }
   .feature { padding: 20px; display: grid; grid-template-columns: 44px 1fr; column-gap: 16px; align-items: start; }
   .feature .ico { margin: 2px 0 0; grid-row: span 2; }
   .feature h3 { font-size: 17px; margin-bottom: 4px; }
-  .help a { padding: 18px 20px; }
+  .help a, .help .static { padding: 18px 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
