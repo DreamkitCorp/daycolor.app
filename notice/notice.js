@@ -38,9 +38,8 @@
   function render(list) {
     root.innerHTML = '';
     if (!list.length) { root.appendChild(el('p', 'state', t('empty'))); return; }
-    list.forEach(function (n, i) {
+    list.forEach(function (n) {
       var d = el('details');
-      if (i < 3) d.open = true; // 최근 3개는 펼쳐서
       var s = el('summary');
       s.appendChild(el('span', 'q', n.title));
       s.appendChild(el('span', 'd', (n.date || '').replace(/-/g, '.')));
