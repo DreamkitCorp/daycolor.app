@@ -10,6 +10,8 @@
     cur = i;
     tabs.forEach(function (t, k) { t.classList.toggle('is-on', k === i); t.setAttribute('aria-selected', k === i ? 'true' : 'false'); });
     imgs.forEach(function (im, k) { im.classList.toggle('is-on', k === i); });
+    var phone = imgs[i] && imgs[i].parentElement;
+    if (phone) phone.classList.toggle('is-bare', imgs[i].classList.contains('shot-scene'));
     setCap();
     var t = tabs[i];
     var row = t.parentElement;
