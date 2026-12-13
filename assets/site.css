@@ -104,6 +104,14 @@ section.block { padding: 88px 0; }
 .page-top a.home img { width: 26px; height: 26px; border-radius: 7px; box-shadow: 0 0 0 1px var(--line); background: #fff; }
 .page h1 { font-size: 32px; letter-spacing: -0.03em; margin: 0 0 20px; font-weight: 800; }
 .in-app .page-top { display: none; }
+/* 공지 언어 선택 = 번역을 준비한 모든 언어 셀렉트박스 (2026-12-13 레인) */
+.lang-pick { position: relative; display: inline-flex; align-items: center; color: var(--sub); }
+.lang-pick:hover { color: var(--text); }
+.lang-pick svg { position: absolute; pointer-events: none; }
+.lang-pick .globe { left: 11px; width: 15px; height: 15px; }
+.lang-pick .chev { right: 11px; width: 10px; height: 10px; }
+.lang-select { -webkit-appearance: none; appearance: none; font: inherit; font-size: 14px; font-weight: 600; color: inherit; background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 7px 30px 7px 32px; max-width: 210px; text-overflow: ellipsis; cursor: pointer; }
+.lang-select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .in-app .page { padding-top: 16px; }
 .list { border-top: 1px solid var(--line); }
 .list details { border-bottom: 1px solid var(--line); }
