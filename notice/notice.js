@@ -64,11 +64,22 @@
   var seq = 0;
   function load() {
     var lang = window.SITE_LANG === 'ko' ? 'ko' : 'en';
+    // 공지 글 언어 (2026-12-13 레인 '앱 지원 언어 전체로 번역'): 화면 글자는 한국어·영어 그대로, 내용은 기기 언어 번역
+    //   ?nl=ja 처럼 앱이 알려 주면 그것, 아니면 영어 화면에서는 브라우저(앱 안 화면이면 기기) 언어. [English] 를 직접 눌렀으면 영어.
+    var contentLang = lang;
+    if (lang !== 'ko') {
+      var forced = new URLSearchParams(location.search).get('nl');
+      var saved = null;
+      try { saved = localStorage.getItem('site-lang'); } catch (e) {}
+      var nav = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+      if (forced && /^[A-Za-z]{2,3}([-_][A-Za-z0-9]{2,8})*$/.test(forced)) contentLang = forced;
+      else if (saved !== 'en' && !/^ko/i.test(nav)) contentLang = nav;
+    }
     var mine = ++seq;
     root.setAttribute('aria-busy', 'true');
     skeleton();
     if (demo) { render(DEMO[lang]); root.removeAttribute('aria-busy'); return; }
-    fetch(API + '?project=' + PROJECT + '&lang=' + lang, { credentials: 'omit' })
+    fetch(API + '?project=' + PROJECT + '&lang=' + encodeURIComponent(contentLang), { credentials: 'omit' })
       .then(function (res) { if (!res.ok) throw new Error(String(res.status)); return res.json(); })
       .then(function (data) { if (mine === seq) render(Array.isArray(data.notices) ? data.notices : []); })
       .catch(function () {
